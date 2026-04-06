@@ -59,6 +59,12 @@ export default function Login() {
         <button className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">
           Login
         </button>
+        <p
+  className="text-sm text-blue-500 cursor-pointer mb-3"
+  onClick={() => (window.location.href = "/forgot-password")}
+>
+  Forgot Password?
+</p>
         <p className="mt-3 text-sm text-center">
   New user?{" "}
   <span
